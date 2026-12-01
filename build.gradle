@@ -1,0 +1,6 @@
+plugins { id 'fabric-loom' version '1.14-SNAPSHOT' }
+version = '1.6.19'
+group = 'local.aresstaff'
+repositories { mavenCentral() }
+dependencies { minecraft 'com.mojang:minecraft:1.21.11'; mappings loom.officialMojangMappings(); modImplementation 'net.fabricmc:fabric-loader:0.18.1' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
